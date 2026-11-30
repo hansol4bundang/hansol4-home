@@ -1282,6 +1282,15 @@ h1, h2, h3, h4, .tagline { text-align: left; word-break: keep-all; overflow-wrap
 .brand { display: inline-flex; align-items: center; gap: 10px; }
 .brand-mark { height: 34px; width: auto; flex: none; display: block; }
 .brand .brand-tx > span { color: var(--accent); }
+
+/* 나아갈 길(앞으로 할 일): 패널로 묶어 잘 보이게 */
+#timeline .tl2 { gap: 28px !important; align-items: start; }
+#timeline .tl-col.next { background: #EFF8F3; border: 0 !important; border-radius: 18px; padding: 26px 28px !important; box-shadow: var(--box-shadow-sm); }
+#timeline .tl-col.next .tl-h { color: var(--accent) !important; }
+#timeline .tl-col.next .tl-cnt { background: var(--accent) !important; color: #FFFFFF !important; padding: 2px 12px !important; border-radius: 99px; font-size: 14px !important; font-weight: 700; }
+#timeline .tl-col.next .tl-list li::before { background: #FFFFFF; border-color: var(--accent); }
+#timeline .tl-col.next .tl-list .d { color: var(--accent); }
+@media (max-width: 860px) { #timeline .tl-col.next { padding: 22px 18px !important; border-top: 0 !important; margin-top: 8px; } }
 </style>
 </head>
 <body>
